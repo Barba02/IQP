@@ -10,7 +10,7 @@ else:
 
 def serializedATN():
     return [
-        4,1,40,275,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        4,1,41,278,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
         6,2,7,7,7,2,8,7,8,2,9,7,9,2,10,7,10,2,11,7,11,1,0,4,0,26,8,0,11,
         0,12,0,27,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,5,1,38,8,1,10,1,12,1,41,
         9,1,3,1,43,8,1,1,1,1,1,1,1,1,1,1,1,1,2,1,2,1,2,1,2,1,3,1,3,1,3,1,
@@ -22,90 +22,92 @@ def serializedATN():
         1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,
         1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,
         1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,1,7,5,7,
-        179,8,7,10,7,12,7,182,9,7,3,7,184,8,7,1,7,3,7,187,8,7,1,8,1,8,1,
-        8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,3,8,203,8,8,1,9,1,
-        9,1,9,1,9,1,9,1,9,5,9,211,8,9,10,9,12,9,214,9,9,1,9,1,9,1,9,1,9,
-        1,9,1,9,1,9,5,9,223,8,9,10,9,12,9,226,9,9,1,9,1,9,1,9,1,9,1,9,1,
-        9,1,9,3,9,235,8,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,5,9,246,8,
-        9,10,9,12,9,249,9,9,1,10,1,10,3,10,253,8,10,1,11,1,11,1,11,1,11,
-        1,11,1,11,1,11,3,11,262,8,11,1,11,1,11,1,11,1,11,1,11,1,11,5,11,
-        270,8,11,10,11,12,11,273,9,11,1,11,0,3,6,18,22,12,0,2,4,6,8,10,12,
-        14,16,18,20,22,0,0,306,0,25,1,0,0,0,2,31,1,0,0,0,4,49,1,0,0,0,6,
-        69,1,0,0,0,8,82,1,0,0,0,10,115,1,0,0,0,12,126,1,0,0,0,14,186,1,0,
-        0,0,16,202,1,0,0,0,18,234,1,0,0,0,20,252,1,0,0,0,22,261,1,0,0,0,
-        24,26,3,2,1,0,25,24,1,0,0,0,26,27,1,0,0,0,27,25,1,0,0,0,27,28,1,
-        0,0,0,28,29,1,0,0,0,29,30,5,0,0,1,30,1,1,0,0,0,31,32,5,1,0,0,32,
-        33,5,36,0,0,33,42,5,2,0,0,34,39,3,4,2,0,35,36,5,3,0,0,36,38,3,4,
-        2,0,37,35,1,0,0,0,38,41,1,0,0,0,39,37,1,0,0,0,39,40,1,0,0,0,40,43,
-        1,0,0,0,41,39,1,0,0,0,42,34,1,0,0,0,42,43,1,0,0,0,43,44,1,0,0,0,
-        44,45,5,4,0,0,45,46,5,5,0,0,46,47,3,6,3,0,47,48,3,8,4,0,48,3,1,0,
-        0,0,49,50,5,36,0,0,50,51,5,6,0,0,51,52,3,6,3,0,52,5,1,0,0,0,53,54,
-        6,3,-1,0,54,70,5,7,0,0,55,70,5,8,0,0,56,70,5,9,0,0,57,58,5,8,0,0,
-        58,59,5,10,0,0,59,60,5,37,0,0,60,70,5,11,0,0,61,62,5,12,0,0,62,63,
-        5,10,0,0,63,64,5,37,0,0,64,70,5,11,0,0,65,66,5,2,0,0,66,67,3,6,3,
-        0,67,68,5,4,0,0,68,70,1,0,0,0,69,53,1,0,0,0,69,55,1,0,0,0,69,56,
-        1,0,0,0,69,57,1,0,0,0,69,61,1,0,0,0,69,65,1,0,0,0,70,79,1,0,0,0,
-        71,72,10,3,0,0,72,73,5,13,0,0,73,78,3,6,3,3,74,75,10,2,0,0,75,76,
-        5,14,0,0,76,78,3,6,3,3,77,71,1,0,0,0,77,74,1,0,0,0,78,81,1,0,0,0,
-        79,77,1,0,0,0,79,80,1,0,0,0,80,7,1,0,0,0,81,79,1,0,0,0,82,86,5,15,
-        0,0,83,85,3,10,5,0,84,83,1,0,0,0,85,88,1,0,0,0,86,84,1,0,0,0,86,
-        87,1,0,0,0,87,89,1,0,0,0,88,86,1,0,0,0,89,90,5,16,0,0,90,9,1,0,0,
-        0,91,92,3,12,6,0,92,93,5,17,0,0,93,94,3,14,7,0,94,95,5,18,0,0,95,
-        116,1,0,0,0,96,97,5,19,0,0,97,98,3,16,8,0,98,99,5,20,0,0,99,100,
-        3,8,4,0,100,101,5,21,0,0,101,102,3,8,4,0,102,116,1,0,0,0,103,104,
-        5,22,0,0,104,105,5,2,0,0,105,106,3,16,8,0,106,107,5,4,0,0,107,108,
-        5,18,0,0,108,116,1,0,0,0,109,110,5,23,0,0,110,116,5,18,0,0,111,112,
-        5,24,0,0,112,113,3,16,8,0,113,114,5,18,0,0,114,116,1,0,0,0,115,91,
-        1,0,0,0,115,96,1,0,0,0,115,103,1,0,0,0,115,109,1,0,0,0,115,111,1,
-        0,0,0,116,11,1,0,0,0,117,127,5,36,0,0,118,119,5,2,0,0,119,127,5,
-        4,0,0,120,121,5,2,0,0,121,122,3,12,6,0,122,123,5,3,0,0,123,124,3,
-        12,6,0,124,125,5,4,0,0,125,127,1,0,0,0,126,117,1,0,0,0,126,118,1,
-        0,0,0,126,120,1,0,0,0,127,13,1,0,0,0,128,187,3,16,8,0,129,187,3,
-        8,4,0,130,131,5,25,0,0,131,132,5,2,0,0,132,187,5,4,0,0,133,134,5,
-        26,0,0,134,135,5,10,0,0,135,136,3,18,9,0,136,137,5,11,0,0,137,138,
-        5,2,0,0,138,139,3,16,8,0,139,140,5,4,0,0,140,187,1,0,0,0,141,142,
-        5,27,0,0,142,143,5,2,0,0,143,144,3,16,8,0,144,145,5,4,0,0,145,187,
-        1,0,0,0,146,147,5,28,0,0,147,148,5,10,0,0,148,149,5,37,0,0,149,150,
-        5,11,0,0,150,151,5,36,0,0,151,152,5,17,0,0,152,153,3,14,7,0,153,
-        154,3,8,4,0,154,187,1,0,0,0,155,156,5,29,0,0,156,157,5,36,0,0,157,
-        158,5,17,0,0,158,159,3,14,7,0,159,160,5,15,0,0,160,161,5,27,0,0,
-        161,162,3,14,7,0,162,163,5,18,0,0,163,164,5,30,0,0,164,165,5,36,
-        0,0,165,166,5,31,0,0,166,167,3,8,4,0,167,168,5,32,0,0,168,169,5,
-        36,0,0,169,170,5,31,0,0,170,171,3,8,4,0,171,172,5,16,0,0,172,187,
-        1,0,0,0,173,174,5,36,0,0,174,183,5,2,0,0,175,180,3,16,8,0,176,177,
-        5,3,0,0,177,179,3,16,8,0,178,176,1,0,0,0,179,182,1,0,0,0,180,178,
-        1,0,0,0,180,181,1,0,0,0,181,184,1,0,0,0,182,180,1,0,0,0,183,175,
-        1,0,0,0,183,184,1,0,0,0,184,185,1,0,0,0,185,187,5,4,0,0,186,128,
-        1,0,0,0,186,129,1,0,0,0,186,130,1,0,0,0,186,133,1,0,0,0,186,141,
-        1,0,0,0,186,146,1,0,0,0,186,155,1,0,0,0,186,173,1,0,0,0,187,15,1,
-        0,0,0,188,203,5,36,0,0,189,190,5,2,0,0,190,203,5,4,0,0,191,203,5,
-        37,0,0,192,193,5,2,0,0,193,194,3,16,8,0,194,195,5,3,0,0,195,196,
-        3,16,8,0,196,197,5,4,0,0,197,203,1,0,0,0,198,199,5,33,0,0,199,203,
-        3,16,8,0,200,201,5,34,0,0,201,203,3,16,8,0,202,188,1,0,0,0,202,189,
-        1,0,0,0,202,191,1,0,0,0,202,192,1,0,0,0,202,198,1,0,0,0,202,200,
-        1,0,0,0,203,17,1,0,0,0,204,205,6,9,-1,0,205,206,5,36,0,0,206,207,
-        5,10,0,0,207,212,3,22,11,0,208,209,5,3,0,0,209,211,3,22,11,0,210,
-        208,1,0,0,0,211,214,1,0,0,0,212,210,1,0,0,0,212,213,1,0,0,0,213,
-        215,1,0,0,0,214,212,1,0,0,0,215,216,5,11,0,0,216,235,1,0,0,0,217,
-        218,5,36,0,0,218,219,5,2,0,0,219,224,3,20,10,0,220,221,5,3,0,0,221,
-        223,3,20,10,0,222,220,1,0,0,0,223,226,1,0,0,0,224,222,1,0,0,0,224,
-        225,1,0,0,0,225,227,1,0,0,0,226,224,1,0,0,0,227,228,5,4,0,0,228,
-        235,1,0,0,0,229,235,5,36,0,0,230,231,5,2,0,0,231,232,3,18,9,0,232,
-        233,5,4,0,0,233,235,1,0,0,0,234,204,1,0,0,0,234,217,1,0,0,0,234,
-        229,1,0,0,0,234,230,1,0,0,0,235,247,1,0,0,0,236,237,10,7,0,0,237,
-        238,5,13,0,0,238,246,3,18,9,8,239,240,10,6,0,0,240,241,5,14,0,0,
-        241,246,3,18,9,7,242,243,10,5,0,0,243,244,5,35,0,0,244,246,3,18,
-        9,6,245,236,1,0,0,0,245,239,1,0,0,0,245,242,1,0,0,0,246,249,1,0,
-        0,0,247,245,1,0,0,0,247,248,1,0,0,0,248,19,1,0,0,0,249,247,1,0,0,
-        0,250,253,3,18,9,0,251,253,5,37,0,0,252,250,1,0,0,0,252,251,1,0,
-        0,0,253,21,1,0,0,0,254,255,6,11,-1,0,255,262,5,8,0,0,256,262,5,37,
-        0,0,257,258,5,2,0,0,258,259,3,22,11,0,259,260,5,4,0,0,260,262,1,
-        0,0,0,261,254,1,0,0,0,261,256,1,0,0,0,261,257,1,0,0,0,262,271,1,
-        0,0,0,263,264,10,3,0,0,264,265,5,13,0,0,265,270,3,22,11,4,266,267,
-        10,2,0,0,267,268,5,14,0,0,268,270,3,22,11,3,269,263,1,0,0,0,269,
-        266,1,0,0,0,270,273,1,0,0,0,271,269,1,0,0,0,271,272,1,0,0,0,272,
-        23,1,0,0,0,273,271,1,0,0,0,22,27,39,42,69,77,79,86,115,126,180,183,
-        186,202,212,224,234,245,247,252,261,269,271
+        179,8,7,10,7,12,7,182,9,7,3,7,184,8,7,1,7,1,7,1,7,1,7,3,7,190,8,
+        7,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,3,8,206,
+        8,8,1,9,1,9,1,9,1,9,1,9,1,9,5,9,214,8,9,10,9,12,9,217,9,9,1,9,1,
+        9,1,9,1,9,1,9,1,9,1,9,5,9,226,8,9,10,9,12,9,229,9,9,1,9,1,9,1,9,
+        1,9,1,9,1,9,1,9,3,9,238,8,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,
+        5,9,249,8,9,10,9,12,9,252,9,9,1,10,1,10,3,10,256,8,10,1,11,1,11,
+        1,11,1,11,1,11,1,11,1,11,3,11,265,8,11,1,11,1,11,1,11,1,11,1,11,
+        1,11,5,11,273,8,11,10,11,12,11,276,9,11,1,11,0,3,6,18,22,12,0,2,
+        4,6,8,10,12,14,16,18,20,22,0,0,310,0,25,1,0,0,0,2,31,1,0,0,0,4,49,
+        1,0,0,0,6,69,1,0,0,0,8,82,1,0,0,0,10,115,1,0,0,0,12,126,1,0,0,0,
+        14,189,1,0,0,0,16,205,1,0,0,0,18,237,1,0,0,0,20,255,1,0,0,0,22,264,
+        1,0,0,0,24,26,3,2,1,0,25,24,1,0,0,0,26,27,1,0,0,0,27,25,1,0,0,0,
+        27,28,1,0,0,0,28,29,1,0,0,0,29,30,5,0,0,1,30,1,1,0,0,0,31,32,5,1,
+        0,0,32,33,5,37,0,0,33,42,5,2,0,0,34,39,3,4,2,0,35,36,5,3,0,0,36,
+        38,3,4,2,0,37,35,1,0,0,0,38,41,1,0,0,0,39,37,1,0,0,0,39,40,1,0,0,
+        0,40,43,1,0,0,0,41,39,1,0,0,0,42,34,1,0,0,0,42,43,1,0,0,0,43,44,
+        1,0,0,0,44,45,5,4,0,0,45,46,5,5,0,0,46,47,3,6,3,0,47,48,3,8,4,0,
+        48,3,1,0,0,0,49,50,5,37,0,0,50,51,5,6,0,0,51,52,3,6,3,0,52,5,1,0,
+        0,0,53,54,6,3,-1,0,54,70,5,7,0,0,55,70,5,8,0,0,56,70,5,9,0,0,57,
+        58,5,8,0,0,58,59,5,10,0,0,59,60,5,38,0,0,60,70,5,11,0,0,61,62,5,
+        12,0,0,62,63,5,10,0,0,63,64,5,38,0,0,64,70,5,11,0,0,65,66,5,2,0,
+        0,66,67,3,6,3,0,67,68,5,4,0,0,68,70,1,0,0,0,69,53,1,0,0,0,69,55,
+        1,0,0,0,69,56,1,0,0,0,69,57,1,0,0,0,69,61,1,0,0,0,69,65,1,0,0,0,
+        70,79,1,0,0,0,71,72,10,3,0,0,72,73,5,13,0,0,73,78,3,6,3,3,74,75,
+        10,2,0,0,75,76,5,14,0,0,76,78,3,6,3,3,77,71,1,0,0,0,77,74,1,0,0,
+        0,78,81,1,0,0,0,79,77,1,0,0,0,79,80,1,0,0,0,80,7,1,0,0,0,81,79,1,
+        0,0,0,82,86,5,15,0,0,83,85,3,10,5,0,84,83,1,0,0,0,85,88,1,0,0,0,
+        86,84,1,0,0,0,86,87,1,0,0,0,87,89,1,0,0,0,88,86,1,0,0,0,89,90,5,
+        16,0,0,90,9,1,0,0,0,91,92,3,12,6,0,92,93,5,17,0,0,93,94,3,14,7,0,
+        94,95,5,18,0,0,95,116,1,0,0,0,96,97,5,19,0,0,97,98,3,16,8,0,98,99,
+        5,20,0,0,99,100,3,8,4,0,100,101,5,21,0,0,101,102,3,8,4,0,102,116,
+        1,0,0,0,103,104,5,22,0,0,104,105,5,2,0,0,105,106,3,16,8,0,106,107,
+        5,4,0,0,107,108,5,18,0,0,108,116,1,0,0,0,109,110,5,23,0,0,110,116,
+        5,18,0,0,111,112,5,24,0,0,112,113,3,16,8,0,113,114,5,18,0,0,114,
+        116,1,0,0,0,115,91,1,0,0,0,115,96,1,0,0,0,115,103,1,0,0,0,115,109,
+        1,0,0,0,115,111,1,0,0,0,116,11,1,0,0,0,117,127,5,37,0,0,118,119,
+        5,2,0,0,119,127,5,4,0,0,120,121,5,2,0,0,121,122,3,12,6,0,122,123,
+        5,3,0,0,123,124,3,12,6,0,124,125,5,4,0,0,125,127,1,0,0,0,126,117,
+        1,0,0,0,126,118,1,0,0,0,126,120,1,0,0,0,127,13,1,0,0,0,128,190,3,
+        16,8,0,129,190,3,8,4,0,130,131,5,25,0,0,131,132,5,2,0,0,132,190,
+        5,4,0,0,133,134,5,26,0,0,134,135,5,10,0,0,135,136,3,18,9,0,136,137,
+        5,11,0,0,137,138,5,2,0,0,138,139,3,16,8,0,139,140,5,4,0,0,140,190,
+        1,0,0,0,141,142,5,27,0,0,142,143,5,2,0,0,143,144,3,16,8,0,144,145,
+        5,4,0,0,145,190,1,0,0,0,146,147,5,28,0,0,147,148,5,10,0,0,148,149,
+        5,38,0,0,149,150,5,11,0,0,150,151,5,37,0,0,151,152,5,17,0,0,152,
+        153,3,14,7,0,153,154,3,8,4,0,154,190,1,0,0,0,155,156,5,29,0,0,156,
+        157,5,37,0,0,157,158,5,17,0,0,158,159,3,14,7,0,159,160,5,15,0,0,
+        160,161,5,27,0,0,161,162,3,14,7,0,162,163,5,18,0,0,163,164,5,30,
+        0,0,164,165,5,37,0,0,165,166,5,31,0,0,166,167,3,8,4,0,167,168,5,
+        32,0,0,168,169,5,37,0,0,169,170,5,31,0,0,170,171,3,8,4,0,171,172,
+        5,16,0,0,172,190,1,0,0,0,173,174,5,37,0,0,174,183,5,2,0,0,175,180,
+        3,16,8,0,176,177,5,3,0,0,177,179,3,16,8,0,178,176,1,0,0,0,179,182,
+        1,0,0,0,180,178,1,0,0,0,180,181,1,0,0,0,181,184,1,0,0,0,182,180,
+        1,0,0,0,183,175,1,0,0,0,183,184,1,0,0,0,184,185,1,0,0,0,185,190,
+        5,4,0,0,186,187,5,33,0,0,187,188,5,2,0,0,188,190,5,4,0,0,189,128,
+        1,0,0,0,189,129,1,0,0,0,189,130,1,0,0,0,189,133,1,0,0,0,189,141,
+        1,0,0,0,189,146,1,0,0,0,189,155,1,0,0,0,189,173,1,0,0,0,189,186,
+        1,0,0,0,190,15,1,0,0,0,191,206,5,37,0,0,192,193,5,2,0,0,193,206,
+        5,4,0,0,194,206,5,38,0,0,195,196,5,2,0,0,196,197,3,16,8,0,197,198,
+        5,3,0,0,198,199,3,16,8,0,199,200,5,4,0,0,200,206,1,0,0,0,201,202,
+        5,34,0,0,202,206,3,16,8,0,203,204,5,35,0,0,204,206,3,16,8,0,205,
+        191,1,0,0,0,205,192,1,0,0,0,205,194,1,0,0,0,205,195,1,0,0,0,205,
+        201,1,0,0,0,205,203,1,0,0,0,206,17,1,0,0,0,207,208,6,9,-1,0,208,
+        209,5,37,0,0,209,210,5,10,0,0,210,215,3,22,11,0,211,212,5,3,0,0,
+        212,214,3,22,11,0,213,211,1,0,0,0,214,217,1,0,0,0,215,213,1,0,0,
+        0,215,216,1,0,0,0,216,218,1,0,0,0,217,215,1,0,0,0,218,219,5,11,0,
+        0,219,238,1,0,0,0,220,221,5,37,0,0,221,222,5,2,0,0,222,227,3,20,
+        10,0,223,224,5,3,0,0,224,226,3,20,10,0,225,223,1,0,0,0,226,229,1,
+        0,0,0,227,225,1,0,0,0,227,228,1,0,0,0,228,230,1,0,0,0,229,227,1,
+        0,0,0,230,231,5,4,0,0,231,238,1,0,0,0,232,238,5,37,0,0,233,234,5,
+        2,0,0,234,235,3,18,9,0,235,236,5,4,0,0,236,238,1,0,0,0,237,207,1,
+        0,0,0,237,220,1,0,0,0,237,232,1,0,0,0,237,233,1,0,0,0,238,250,1,
+        0,0,0,239,240,10,7,0,0,240,241,5,13,0,0,241,249,3,18,9,8,242,243,
+        10,6,0,0,243,244,5,14,0,0,244,249,3,18,9,7,245,246,10,5,0,0,246,
+        247,5,36,0,0,247,249,3,18,9,6,248,239,1,0,0,0,248,242,1,0,0,0,248,
+        245,1,0,0,0,249,252,1,0,0,0,250,248,1,0,0,0,250,251,1,0,0,0,251,
+        19,1,0,0,0,252,250,1,0,0,0,253,256,3,18,9,0,254,256,5,38,0,0,255,
+        253,1,0,0,0,255,254,1,0,0,0,256,21,1,0,0,0,257,258,6,11,-1,0,258,
+        265,5,8,0,0,259,265,5,38,0,0,260,261,5,2,0,0,261,262,3,22,11,0,262,
+        263,5,4,0,0,263,265,1,0,0,0,264,257,1,0,0,0,264,259,1,0,0,0,264,
+        260,1,0,0,0,265,274,1,0,0,0,266,267,10,3,0,0,267,268,5,13,0,0,268,
+        273,3,22,11,4,269,270,10,2,0,0,270,271,5,14,0,0,271,273,3,22,11,
+        3,272,266,1,0,0,0,272,269,1,0,0,0,273,276,1,0,0,0,274,272,1,0,0,
+        0,274,275,1,0,0,0,275,23,1,0,0,0,276,274,1,0,0,0,22,27,39,42,69,
+        77,79,86,115,126,180,183,189,205,215,227,237,248,250,255,264,272,
+        274
     ]
 
 class IsaParser ( Parser ):
@@ -123,8 +125,8 @@ class IsaParser ( Parser ):
                      "'fin'", "'*'", "'+'", "'{'", "'}'", "':='", "';'", 
                      "'if'", "'then'", "'else'", "'discard'", "'skip'", 
                      "'return'", "'new'", "'apply'", "'measure'", "'for'", 
-                     "'while'", "'continue'", "'=>'", "'exit'", "'inl'", 
-                     "'inr'", "'@'" ]
+                     "'while'", "'continue'", "'=>'", "'exit'", "'barba'", 
+                     "'inl'", "'inr'", "'@'" ]
 
     symbolicNames = [ "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
                       "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
@@ -135,7 +137,8 @@ class IsaParser ( Parser ):
                       "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
                       "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
                       "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
-                      "ID", "INT", "LINE_COMMENT", "BLOCK_COMMENT", "WS" ]
+                      "<INVALID>", "ID", "INT", "LINE_COMMENT", "BLOCK_COMMENT", 
+                      "WS" ]
 
     RULE_program = 0
     RULE_proc = 1
@@ -189,11 +192,12 @@ class IsaParser ( Parser ):
     T__32=33
     T__33=34
     T__34=35
-    ID=36
-    INT=37
-    LINE_COMMENT=38
-    BLOCK_COMMENT=39
-    WS=40
+    T__35=36
+    ID=37
+    INT=38
+    LINE_COMMENT=39
+    BLOCK_COMMENT=40
+    WS=41
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -316,7 +320,7 @@ class IsaParser ( Parser ):
             self.state = 42
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            if _la==36:
+            if _la==37:
                 self.state = 34
                 self.param()
                 self.state = 39
@@ -713,7 +717,7 @@ class IsaParser ( Parser ):
             self.state = 86
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 68749361156) != 0):
+            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 137468837892) != 0):
                 self.state = 83
                 self.stmt()
                 self.state = 88
@@ -848,7 +852,7 @@ class IsaParser ( Parser ):
             self.state = 115
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [2, 36]:
+            if token in [2, 37]:
                 localctx = IsaParser.LetStmtContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
                 self.state = 91
@@ -1122,6 +1126,20 @@ class IsaParser ( Parser ):
                 return visitor.visitChildren(self)
 
 
+    class SignatureContext(TermContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a IsaParser.TermContext
+            super().__init__(parser)
+            self.copyFrom(ctx)
+
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitSignature" ):
+                return visitor.visitSignature(self)
+            else:
+                return visitor.visitChildren(self)
+
+
     class NewTermContext(TermContext):
 
         def __init__(self, parser, ctx:ParserRuleContext): # actually a IsaParser.TermContext
@@ -1223,7 +1241,7 @@ class IsaParser ( Parser ):
         self.enterRule(localctx, 14, self.RULE_term)
         self._la = 0 # Token type
         try:
-            self.state = 186
+            self.state = 189
             self._errHandler.sync(self)
             la_ = self._interp.adaptivePredict(self._input,11,self._ctx)
             if la_ == 1:
@@ -1353,7 +1371,7 @@ class IsaParser ( Parser ):
                 self.state = 183
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
-                if (((_la) & ~0x3f) == 0 and ((1 << _la) & 231928233988) != 0):
+                if (((_la) & ~0x3f) == 0 and ((1 << _la) & 463856467972) != 0):
                     self.state = 175
                     self.value()
                     self.state = 180
@@ -1371,6 +1389,17 @@ class IsaParser ( Parser ):
 
 
                 self.state = 185
+                self.match(IsaParser.T__3)
+                pass
+
+            elif la_ == 9:
+                localctx = IsaParser.SignatureContext(self, localctx)
+                self.enterOuterAlt(localctx, 9)
+                self.state = 186
+                self.match(IsaParser.T__32)
+                self.state = 187
+                self.match(IsaParser.T__1)
+                self.state = 188
                 self.match(IsaParser.T__3)
                 pass
 
@@ -1507,62 +1536,62 @@ class IsaParser ( Parser ):
         localctx = IsaParser.ValueContext(self, self._ctx, self.state)
         self.enterRule(localctx, 16, self.RULE_value)
         try:
-            self.state = 202
+            self.state = 205
             self._errHandler.sync(self)
             la_ = self._interp.adaptivePredict(self._input,12,self._ctx)
             if la_ == 1:
                 localctx = IsaParser.VarValueContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
-                self.state = 188
+                self.state = 191
                 self.match(IsaParser.ID)
                 pass
 
             elif la_ == 2:
                 localctx = IsaParser.UnitValueContext(self, localctx)
                 self.enterOuterAlt(localctx, 2)
-                self.state = 189
+                self.state = 192
                 self.match(IsaParser.T__1)
-                self.state = 190
+                self.state = 193
                 self.match(IsaParser.T__3)
                 pass
 
             elif la_ == 3:
                 localctx = IsaParser.BitValueContext(self, localctx)
                 self.enterOuterAlt(localctx, 3)
-                self.state = 191
+                self.state = 194
                 self.match(IsaParser.INT)
                 pass
 
             elif la_ == 4:
                 localctx = IsaParser.PairValueContext(self, localctx)
                 self.enterOuterAlt(localctx, 4)
-                self.state = 192
-                self.match(IsaParser.T__1)
-                self.state = 193
-                self.value()
-                self.state = 194
-                self.match(IsaParser.T__2)
                 self.state = 195
-                self.value()
+                self.match(IsaParser.T__1)
                 self.state = 196
+                self.value()
+                self.state = 197
+                self.match(IsaParser.T__2)
+                self.state = 198
+                self.value()
+                self.state = 199
                 self.match(IsaParser.T__3)
                 pass
 
             elif la_ == 5:
                 localctx = IsaParser.InlValueContext(self, localctx)
                 self.enterOuterAlt(localctx, 5)
-                self.state = 198
-                self.match(IsaParser.T__32)
-                self.state = 199
+                self.state = 201
+                self.match(IsaParser.T__33)
+                self.state = 202
                 self.value()
                 pass
 
             elif la_ == 6:
                 localctx = IsaParser.InrValueContext(self, localctx)
                 self.enterOuterAlt(localctx, 6)
-                self.state = 200
-                self.match(IsaParser.T__33)
-                self.state = 201
+                self.state = 203
+                self.match(IsaParser.T__34)
+                self.state = 204
                 self.value()
                 pass
 
@@ -1740,7 +1769,7 @@ class IsaParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 234
+            self.state = 237
             self._errHandler.sync(self)
             la_ = self._interp.adaptivePredict(self._input,15,self._ctx)
             if la_ == 1:
@@ -1748,25 +1777,25 @@ class IsaParser ( Parser ):
                 self._ctx = localctx
                 _prevctx = localctx
 
-                self.state = 205
+                self.state = 208
                 self.match(IsaParser.ID)
-                self.state = 206
+                self.state = 209
                 self.match(IsaParser.T__9)
-                self.state = 207
+                self.state = 210
                 self.ftype(0)
-                self.state = 212
+                self.state = 215
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
                 while _la==3:
-                    self.state = 208
+                    self.state = 211
                     self.match(IsaParser.T__2)
-                    self.state = 209
+                    self.state = 212
                     self.ftype(0)
-                    self.state = 214
+                    self.state = 217
                     self._errHandler.sync(self)
                     _la = self._input.LA(1)
 
-                self.state = 215
+                self.state = 218
                 self.match(IsaParser.T__10)
                 pass
 
@@ -1774,25 +1803,25 @@ class IsaParser ( Parser ):
                 localctx = IsaParser.FqcAppContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 217
+                self.state = 220
                 self.match(IsaParser.ID)
-                self.state = 218
+                self.state = 221
                 self.match(IsaParser.T__1)
-                self.state = 219
+                self.state = 222
                 self.fqcArg()
-                self.state = 224
+                self.state = 227
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
                 while _la==3:
-                    self.state = 220
+                    self.state = 223
                     self.match(IsaParser.T__2)
-                    self.state = 221
+                    self.state = 224
                     self.fqcArg()
-                    self.state = 226
+                    self.state = 229
                     self._errHandler.sync(self)
                     _la = self._input.LA(1)
 
-                self.state = 227
+                self.state = 230
                 self.match(IsaParser.T__3)
                 pass
 
@@ -1800,7 +1829,7 @@ class IsaParser ( Parser ):
                 localctx = IsaParser.FqcNameContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 229
+                self.state = 232
                 self.match(IsaParser.ID)
                 pass
 
@@ -1808,17 +1837,17 @@ class IsaParser ( Parser ):
                 localctx = IsaParser.FqcParenContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 230
+                self.state = 233
                 self.match(IsaParser.T__1)
-                self.state = 231
+                self.state = 234
                 self.fqc(0)
-                self.state = 232
+                self.state = 235
                 self.match(IsaParser.T__3)
                 pass
 
 
             self._ctx.stop = self._input.LT(-1)
-            self.state = 247
+            self.state = 250
             self._errHandler.sync(self)
             _alt = self._interp.adaptivePredict(self._input,17,self._ctx)
             while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
@@ -1826,50 +1855,50 @@ class IsaParser ( Parser ):
                     if self._parseListeners is not None:
                         self.triggerExitRuleEvent()
                     _prevctx = localctx
-                    self.state = 245
+                    self.state = 248
                     self._errHandler.sync(self)
                     la_ = self._interp.adaptivePredict(self._input,16,self._ctx)
                     if la_ == 1:
                         localctx = IsaParser.FqcTimesContext(self, IsaParser.FqcContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_fqc)
-                        self.state = 236
+                        self.state = 239
                         if not self.precpred(self._ctx, 7):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 7)")
-                        self.state = 237
+                        self.state = 240
                         self.match(IsaParser.T__12)
-                        self.state = 238
+                        self.state = 241
                         self.fqc(8)
                         pass
 
                     elif la_ == 2:
                         localctx = IsaParser.FqcPlusContext(self, IsaParser.FqcContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_fqc)
-                        self.state = 239
+                        self.state = 242
                         if not self.precpred(self._ctx, 6):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 6)")
-                        self.state = 240
+                        self.state = 243
                         self.match(IsaParser.T__13)
-                        self.state = 241
+                        self.state = 244
                         self.fqc(7)
                         pass
 
                     elif la_ == 3:
                         localctx = IsaParser.FqcCompContext(self, IsaParser.FqcContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_fqc)
-                        self.state = 242
+                        self.state = 245
                         if not self.precpred(self._ctx, 5):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 5)")
-                        self.state = 243
-                        self.match(IsaParser.T__34)
-                        self.state = 244
+                        self.state = 246
+                        self.match(IsaParser.T__35)
+                        self.state = 247
                         self.fqc(6)
                         pass
 
              
-                self.state = 249
+                self.state = 252
                 self._errHandler.sync(self)
                 _alt = self._interp.adaptivePredict(self._input,17,self._ctx)
 
@@ -1913,17 +1942,17 @@ class IsaParser ( Parser ):
         localctx = IsaParser.FqcArgContext(self, self._ctx, self.state)
         self.enterRule(localctx, 20, self.RULE_fqcArg)
         try:
-            self.state = 252
+            self.state = 255
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [2, 36]:
+            if token in [2, 37]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 250
+                self.state = 253
                 self.fqc(0)
                 pass
-            elif token in [37]:
+            elif token in [38]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 251
+                self.state = 254
                 self.match(IsaParser.INT)
                 pass
             else:
@@ -2051,7 +2080,7 @@ class IsaParser ( Parser ):
         self.enterRecursionRule(localctx, 22, self.RULE_ftype, _p)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 261
+            self.state = 264
             self._errHandler.sync(self)
             token = self._input.LA(1)
             if token in [8]:
@@ -2059,32 +2088,32 @@ class IsaParser ( Parser ):
                 self._ctx = localctx
                 _prevctx = localctx
 
-                self.state = 255
+                self.state = 258
                 self.match(IsaParser.T__7)
                 pass
-            elif token in [37]:
+            elif token in [38]:
                 localctx = IsaParser.FZeroOneContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 256
+                self.state = 259
                 self.match(IsaParser.INT)
                 pass
             elif token in [2]:
                 localctx = IsaParser.FParenContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 257
+                self.state = 260
                 self.match(IsaParser.T__1)
-                self.state = 258
+                self.state = 261
                 self.ftype(0)
-                self.state = 259
+                self.state = 262
                 self.match(IsaParser.T__3)
                 pass
             else:
                 raise NoViableAltException(self)
 
             self._ctx.stop = self._input.LT(-1)
-            self.state = 271
+            self.state = 274
             self._errHandler.sync(self)
             _alt = self._interp.adaptivePredict(self._input,21,self._ctx)
             while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
@@ -2092,37 +2121,37 @@ class IsaParser ( Parser ):
                     if self._parseListeners is not None:
                         self.triggerExitRuleEvent()
                     _prevctx = localctx
-                    self.state = 269
+                    self.state = 272
                     self._errHandler.sync(self)
                     la_ = self._interp.adaptivePredict(self._input,20,self._ctx)
                     if la_ == 1:
                         localctx = IsaParser.FTensorContext(self, IsaParser.FtypeContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_ftype)
-                        self.state = 263
+                        self.state = 266
                         if not self.precpred(self._ctx, 3):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 3)")
-                        self.state = 264
+                        self.state = 267
                         self.match(IsaParser.T__12)
-                        self.state = 265
+                        self.state = 268
                         self.ftype(4)
                         pass
 
                     elif la_ == 2:
                         localctx = IsaParser.FSumContext(self, IsaParser.FtypeContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_ftype)
-                        self.state = 266
+                        self.state = 269
                         if not self.precpred(self._ctx, 2):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 2)")
-                        self.state = 267
+                        self.state = 270
                         self.match(IsaParser.T__13)
-                        self.state = 268
+                        self.state = 271
                         self.ftype(3)
                         pass
 
              
-                self.state = 273
+                self.state = 276
                 self._errHandler.sync(self)
                 _alt = self._interp.adaptivePredict(self._input,21,self._ctx)
 

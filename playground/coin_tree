@@ -1,0 +1,45 @@
+Program
+  Proc
+    'proc'
+    'coin'
+    '('
+    ')'
+    '->'
+    BitType  'bit'
+    Block
+      '{'
+      LetStmt
+        VarPattern  'q'
+        ':='
+        NewTerm
+          'new'
+          '('
+          ')'
+        ';'
+      LetStmt
+        VarPattern  'q'
+        ':='
+        ApplyTerm
+          'apply'
+          '['
+          FqcName  'H'
+          ']'
+          '('
+          VarValue  'q'
+          ')'
+        ';'
+      LetStmt
+        VarPattern  'b'
+        ':='
+        MeasureTerm
+          'measure'
+          '('
+          VarValue  'q'
+          ')'
+        ';'
+      ReturnStmt
+        'return'
+        VarValue  'b'
+        ';'
+      '}'
+  '<EOF>'

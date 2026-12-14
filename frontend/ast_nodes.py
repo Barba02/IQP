@@ -333,3 +333,4 @@ class Proc:
 class Program:
     procs: List[Proc]
     span: Optional[Span] = _span()
+    easter_eggs: List[str] = field(default_factory=list, compare=False, repr=False, kw_only=True)

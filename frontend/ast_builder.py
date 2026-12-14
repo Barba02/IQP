@@ -14,8 +14,29 @@ def _sp(ctx) -> A.Span:
 class AstBuilder(IsaVisitor):
     # ---- program / procs --------------------------------------------------
     def visitProgram(self, ctx):
-        return A.Program([self.visit(p) for p in ctx.proc()], span=_sp(ctx))
+        self.easter_eggs = []
+        procs = [self.visit(p) for p in ctx.proc()]
+        return A.Program(procs, span=_sp(ctx), easter_eggs=sorted(set(self.easter_eggs)))
 
+    def visitSignature(self, ctx):
+        sp = _sp(ctx)
+        self.easter_eggs.append("barba")
+        a, b, x, y = "_barba_author", "_barba_beard", "_barba_x", "_barba_y"
+        V = lambda n: A.Var(n, span=sp)
+        L = lambda pat, term: A.LetStmt(pat, term, span=sp)
+        P = lambda n: A.PVar(n, span=sp)
+        stmts = [
+            L(P(a), A.NewTerm(span=sp)),
+            L(P(b), A.NewTerm(span=sp)),
+            L(P(a), A.ApplyTerm(A.FName("H", span=sp), V(a), span=sp)),
+            L(A.PPair(P(a), P(b), span=sp),
+            A.ApplyTerm(A.FName("CX", span=sp), A.PairV(V(a), V(b), span=sp), span=sp)),
+            L(P(x), A.MeasureTerm(V(a), span=sp)),
+            L(P(y), A.MeasureTerm(V(b), span=sp)),
+            A.ReturnStmt(A.PairV(V(x), V(y), span=sp), span=sp),
+        ]
+        return A.BlockTerm(A.Block(stmts, span=sp), span=sp)
+    
     def visitProc(self, ctx):
         params = [self.visit(p) for p in ctx.param()]
         return A.Proc(ctx.ID().getText(), params, self.visit(ctx.type_()), self.visit(ctx.block()), span=_sp(ctx))

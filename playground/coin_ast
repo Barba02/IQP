@@ -1,0 +1,34 @@
+Program
+  .procs:
+    Proc
+      .name = 'coin'
+      .params:
+      .ret_type:
+        BitT()
+      .body:
+        Block
+          .stmts:
+            LetStmt
+              .pattern:
+                PVar(name='q')
+              .term:
+                NewTerm()
+            LetStmt
+              .pattern:
+                PVar(name='q')
+              .term:
+                ApplyTerm
+                  .gate:
+                    FName(name='H')
+                  .arg:
+                    Var(name='q')
+            LetStmt
+              .pattern:
+                PVar(name='b')
+              .term:
+                MeasureTerm
+                  .arg:
+                    Var(name='q')
+            ReturnStmt
+              .value:
+                Var(name='b')

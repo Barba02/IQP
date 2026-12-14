@@ -55,6 +55,7 @@ term
           'exit' ID '=>' block
       '}'                                                          # WhileTerm
     | ID '(' (value (',' value)*)? ')'                             # CallTerm
+    | 'barba' '(' ')'                                              # Signature
     ;
 
 value

@@ -37,6 +37,9 @@ from compiler.pipeline import DEFAULT_DEPTH
 
 def frontend(path):
     prog = parse_file(path)
+    if prog.easter_eggs:
+        from tools.barba import banner
+        print(banner(), file=sys.stderr)
     info = analyze(prog)
     return prog, info, build_ir(prog, info)
 

@@ -1,0 +1,4 @@
+proc signature() -> bit * bit {
+    s := barba();
+    return s;
+}

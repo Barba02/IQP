@@ -149,6 +149,11 @@ class IsaVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by IsaParser#Signature.
+    def visitSignature(self, ctx:IsaParser.SignatureContext):
+        return self.visitChildren(ctx)
+
+
     # Visit a parse tree produced by IsaParser#VarValue.
     def visitVarValue(self, ctx:IsaParser.VarValueContext):
         return self.visitChildren(ctx)
