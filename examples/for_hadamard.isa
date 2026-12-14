@@ -1,0 +1,5 @@
+// Counted loop (§14): f^3 with f = H.  Denotes H^3 = H on the carried qubit.
+proc h_cubed(q : qubit) -> qubit {
+    q := for[3] x := q { x := apply[H](x); return x; };
+    return q;
+}

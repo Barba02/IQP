@@ -1,0 +1,9 @@
+proc f() -> unit {
+    q := new();
+    r := while p := q {
+        measure (p, ());
+        continue y => { return y; }
+        exit y => { return (); }
+    };
+    return r;
+}

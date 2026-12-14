@@ -1,0 +1,9 @@
+// Classical values joined from the two branches of an `if` (constants 0/1), returned next to a qubit.
+// Outcome 0/1 of the fair coin is returned as a bit; the qubit is untouched.
+proc coin_bit(q : qubit) -> bit * qubit {
+    a := new();
+    a := apply[H](a);
+    b := measure(a);
+    if b then { c := 1; } else { c := 0; }
+    return (c, q);
+}

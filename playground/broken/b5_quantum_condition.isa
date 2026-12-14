@@ -1,0 +1,5 @@
+proc f() -> qubit {
+    q := new();
+    if q then { skip; } else { skip; }
+    return q;
+}

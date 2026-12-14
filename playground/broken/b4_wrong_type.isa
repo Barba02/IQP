@@ -1,0 +1,5 @@
+proc f(a : qubit, b : qubit) -> qubit {
+    (a, b) := apply[H]((a, b));
+    discard(b);
+    return a;
+}

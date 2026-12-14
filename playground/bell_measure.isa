@@ -1,0 +1,9 @@
+proc bell2() -> bit * bit {
+    a := new();
+    b := new();
+    a := apply[H](a);
+    (a, b) := apply[CX]((a, b));
+    x := measure(a);
+    y := measure(b);
+    return (x, y);
+}

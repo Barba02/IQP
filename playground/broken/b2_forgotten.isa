@@ -1,0 +1,6 @@
+proc f() -> bit {
+    q := new();
+    b := measure(q);
+    r := new();
+    return b;
+}

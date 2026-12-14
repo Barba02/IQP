@@ -1,0 +1,6 @@
+proc coin() -> bit {
+    q := new();
+    q := apply[H](q);
+    b := measure(q);
+    return b;
+}

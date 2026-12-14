@@ -1,0 +1,9 @@
+// Example 21.2: the guard prepares |0>, so the loop exits at once.  L = id (no tail).
+proc exit_now() -> unit {
+    r := while p := { q := new(); return q; } {
+        measure { discard(p); q := new(); return (q, ()); };
+        continue y => { q := new(); return q; }
+        exit y => { return (); }
+    };
+    return r;
+}

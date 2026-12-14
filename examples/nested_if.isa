@@ -1,0 +1,16 @@
+// Nested classical control (case within case): the inner branches run only if the outer outcome is 1.
+// OpenQASM 2.0 cannot test two registers at once, so the compiler materialises a flag register.
+proc nested(q : qubit, r : qubit) -> qubit * qubit {
+    a := new();
+    a := apply[H](a);
+    b := measure(a);
+    c := new();
+    c := apply[H](c);
+    d := measure(c);
+    if b then {
+        if d then { (q, r) := apply[CX]((q, r)); } else { q := apply[X](q); }
+    } else {
+        r := apply[Z](r);
+    }
+    return (q, r);
+}

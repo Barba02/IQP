@@ -1,0 +1,8 @@
+// The branches return their qubits in different orders: the join must route qubits to common slots.
+proc swap_join(x : qubit, y : qubit) -> qubit * qubit {
+    a := new();
+    a := apply[H](a);
+    b := measure(a);
+    if b then { z := (y, x); } else { z := (x, y); }
+    return z;
+}
