@@ -1,0 +1,4 @@
+proc cx(a : qubit, b : qubit) -> qubit * qubit {
+    (a, b) := apply[CX]((a, b));
+    return (a, b);
+}
