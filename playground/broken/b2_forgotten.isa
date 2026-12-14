@@ -2,5 +2,6 @@ proc f() -> bit {
     q := new();
     b := measure(q);
     r := new();
+    discard(r)
     return b;
 }

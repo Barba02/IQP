@@ -1,3 +1,5 @@
 proc f(q : qubit) -> (qubit * qubit) {
-    return (q, q);
+    copy_q := new();
+    (q, copy_q) := apply[CX]((q, copy_q));
+    return (q, copy_q);
 }

@@ -1,5 +1,6 @@
-proc f() -> qubit {
+proc f() -> bit {
     q := new();
-    if q then { skip; } else { skip; }
-    return q;
+    q_value := measure(q);
+    if q_value then { skip; } else { skip; }
+    return q_value;
 }

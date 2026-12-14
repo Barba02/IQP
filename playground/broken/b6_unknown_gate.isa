@@ -1,4 +1,4 @@
 proc f(q : qubit) -> qubit {
-    q := apply[Hadamard](q);
+    q := apply[H](q);
     return q;
 }

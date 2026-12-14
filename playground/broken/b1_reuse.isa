@@ -1,5 +1,5 @@
 proc f(q : qubit) -> qubit {
     r := apply[X](q);
-    s := apply[Z](q);
-    return r;
+    s := apply[Z](r);
+    return s;
 }

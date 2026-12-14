@@ -1,0 +1,10 @@
+proc inside_branch_declaration() -> unit {
+    q := new();
+    q_value := measure(q);
+    if q_value then {
+        x := new();
+        discard(x);
+    }
+    else { skip; }
+    return ();
+}

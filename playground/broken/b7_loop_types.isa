@@ -1,9 +1,21 @@
+// A measured while loop.  The loop-carried state is one qubit.
 proc f() -> unit {
+    // Initial loop state: a fresh qubit in |0>.
     q := new();
+
+    // p is the loop-carried state, initialised from q.
     r := while p := q {
+        // Guard: measure the qubit p.  Outcome 1 means "continue", outcome 0 means "exit" (section 15.4)
+        // The "()" is the empty residual that travels with the bit; here it carries nothing.
         measure (p, ());
-        continue y => { return y; }
+
+        // Continue branch: must return the NEW loop state, so it has the same type as q, namely qubit
+        continue y => { q := new(); return q; }
+
+        // Exit branch: leaves the loop and produces the loop's result, here the unit value ().
         exit y => { return (); }
     };
+
+    // r is the result of the exit branch, i.e. ().
     return r;
 }
