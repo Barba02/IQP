@@ -1,0 +1,23 @@
+// python isa.py run examples/teleport.isa --state bell --ref 1
+/*
+--ref 1 adds an extra qubit entangled with the program's input and never touched by the program.
+If the output is again the same Bell pair, the program acted as the identity on the whole input space, not just on one test state.
+This is how channels are tested: entanglement with a reference detects errors that a single input would hide
+*/
+
+proc teleport(psi : qubit) -> bit {
+    a := new();
+    b := new();
+    a := apply[H](a);
+    (a, b) := apply[CX]((a, b));
+    (psi, a) := apply[CX]((psi, a));
+    psi := apply[H](psi);
+    m1 := measure(psi);
+    m2 := measure(a);
+    if m2 then { b := apply[X](b); } else { skip; }
+    if m1 then { b := apply[Z](b); } else { skip; }
+
+    b_val := measure(b);
+
+    return b_val;
+}
