@@ -1,0 +1,40 @@
+proc alternating_cx() -> bit * bit {
+    // Two fresh qubits, both in |0>.
+    a := new();
+    b := new();
+
+    // Create in superposition
+    a := apply[H](a);
+    b := apply[H](b);
+
+    // Counted loop, 4 iterations. The loop has no index, so the carried
+    // state is the pair (t, (a, b)):
+    //   t      = parity bit (0 = even step, 1 = odd step), starts at 0
+    //   (a, b) = the two qubits, handed from one iteration to the next
+    (t, (a, b)) := for[4] x := (0, (a, b)) {
+        // Unpack the carried state into t and the two qubits c, d.
+        (t, ab) := x;
+        (c, d) := ab;
+
+        if t then {
+            // Odd step: control = b (d), target = a (c).
+            (d, c) := apply[CX]((d, c));
+            t := 0; // next step is even
+        } else {
+            // Even step: control = a (c), target = b (d).
+            (c, d) := apply[CX]((c, d));
+            t := 1; // next step is odd
+        }
+
+        // New carried state; qubits must be re-bound and returned (linearity).
+        return (t, (c, d));
+    };
+
+    // t is only bookkeeping; drop it before the program ends.
+    discard(t);
+
+    // Measure both qubits and return the classical results.
+    x := measure(a);
+    y := measure(b);
+    return (x, y);
+}
