@@ -1,0 +1,6 @@
+// not an exact translation
+
+proc cv(a : qubit, b : qubit) -> qubit * qubit {
+    (a, b) := apply[ctrl(V)]((a, b));
+    return (a, b);
+}

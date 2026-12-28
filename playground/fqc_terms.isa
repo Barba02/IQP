@@ -1,0 +1,10 @@
+proc vv(q : qubit) -> qubit {
+    // q := apply[V @ V](q); // compiles into X
+    // q := apply[S @ S](q); // compiles into Z
+    // q := apply[H @ H](q); // compiles into I
+    // q := apply[H @ X @ H](q); // compiles into Z
+    // q := apply[H @ Z @ H](q); // compiles into X
+    q := apply[T @ T @ T @ T](q); // compiles into Z
+
+    return q;
+}

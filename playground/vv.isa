@@ -1,4 +1,0 @@
-proc vv(q : qubit) -> qubit {
-    q := apply[V @ V](q);
-    return q;
-}
