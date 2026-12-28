@@ -1,8 +1,22 @@
-// Example 21.1: the guard prepares |1>, the loop never exits.  L = 0 and the whole mass is tail.
+// The measured guard always produces |1>, so the loop never exits.
+// Its denotation L is therefore 0 and all probability mass remains as tail mass.
+
 proc diverge() -> unit {
-    r := while p := { q := new(); return q; } {
-        measure { discard(p); q := new(); q := apply[X](q); return (q, ()); };
-        continue y => { q := new(); return q; }
+    // Initialise the loop-carried qubit p to |1>.
+    r := while p := {
+        q := new();
+        q := apply[X](q);
+        return q;
+    } {
+        // Measuring |1> always gives outcome 1, so control takes continue.
+        measure (p, ());
+
+        continue y => {
+            // Prepare |1> for the next guard.
+            a := new();
+            a := apply[X](a);
+            return a;
+        }
         exit y => { return (); }
     };
     return r;
