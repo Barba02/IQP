@@ -30,7 +30,7 @@ import numpy as np
 from fqc import terms as F
 from interpreter.interpreter import region_matrix
 
-TOL = 1e-10
+TOL = 1e-14  # float round-off only; a looser value would swallow the small phases of a large QFT
 RECON_TOL = 1e-12
 
 
@@ -136,8 +136,10 @@ def equal_up_to_phase(a: np.ndarray, b: np.ndarray, tol: float = TOL) -> bool:
     return bool(np.allclose(a, ph * b, atol=tol))
 
 
-def _is_scalar(m: np.ndarray) -> bool:
-    return equal_up_to_phase(m, np.eye(m.shape[0], dtype=complex))
+def _is_exact_scalar(term: F.Term, level: int) -> bool:
+    """Is R_k(term) a multiple of the identity?  Decided in the exact ring, never with a float tolerance."""
+    m = term.matrix(level)
+    return all((x == m[0][0]) if i == j else x.is_zero() for i, row in enumerate(m) for j, x in enumerate(row))
 
 
 def _fmt(x: float) -> str:
@@ -181,8 +183,8 @@ def _lower(term: F.Term, wires: List[int], level: int, out: Lowered, allow_numer
     if n == 0:
         return
     M = region_matrix(term, level)
-    if _is_scalar(M):
-        if not np.allclose(M, np.eye(2**n)):
+    if _is_exact_scalar(term, level):
+        if not np.array_equal(M, np.eye(2**n)):
             out.notes.append("global phase dropped (exact under conjugation)")
         return
     # 2. library match (all wire orders)

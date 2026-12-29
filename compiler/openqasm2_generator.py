@@ -26,7 +26,7 @@ from fqc import terms as F
 from ir import nodes as N
 from semantic import types as T
 from .lowering import GateOp, Lowered, LoweringError, lower_region
-from .pipeline import DEFAULT_DEPTH, lower_ir
+from .pipeline import DEFAULT_DEPTH, deep_recursion, lower_ir
 
 
 class CompileError(Exception):
@@ -352,6 +352,7 @@ def _rebuild(ftype: F.FType, slots: List[int]):
     raise CompileError(f"unsupported region type {F.show_type(ftype)}")
 
 
+@deep_recursion
 def compile_to_openqasm2(ir: N.IRProgram, depth: int = DEFAULT_DEPTH, entry: Optional[str] = None, bit_args: Optional[Dict[str, int]] = None, n_reference: int = 0, allow_numeric: bool = True) -> QasmProgram:
     """Compile the entry procedure.  `depth` is the while-unrolling depth m (decision D2)."""
     lowered = lower_ir(ir, depth)
