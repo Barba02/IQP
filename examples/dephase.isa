@@ -3,6 +3,11 @@ proc dephase(q : qubit) -> qubit {
     a := new();
     a := apply[H](a);
     b := measure(a);
-    if b then { q := apply[Z](q); } else { skip; }
+    if b then {
+        q := apply[Z](q);
+    }
+    else {
+        skip;
+    }
     return q;
 }

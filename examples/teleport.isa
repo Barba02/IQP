@@ -9,7 +9,11 @@ proc teleport(psi : qubit) -> qubit {
     psi := apply[H](psi);
     m1 := measure(psi);
     m2 := measure(a);
-    if m2 then { b := apply[X](b); } else { skip; }
-    if m1 then { b := apply[Z](b); } else { skip; }
+    if m2 then {
+        b := apply[X](b); // if(m1==1) x q[2];
+    } else { skip; }
+    if m1 then {
+        b := apply[Z](b); // if(m0==1) z q[2]
+    } else { skip; }
     return b;
 }

@@ -8,7 +8,16 @@ proc nested(q : qubit, r : qubit) -> qubit * qubit {
     c := apply[H](c);
     d := measure(c);
     if b then {
-        if d then { (q, r) := apply[CX]((q, r)); } else { q := apply[X](q); }
+        if d then {
+
+            (q, r) := apply[CX]((q, r));
+        }
+        else {
+            // This branch combines m0 == 1 (outer condition b == 1) and m1 == 0 (inner condition d == 0).
+            // The generated flag sequence is: if(m0==1) x q[2]; if(m1==0) cx q[2],q[3]; measure q[3] -> f0[0];
+            // Ancilla q[3] is 1 exactly when both conditions hold, so measuring it gives f0 for the next if.
+            q := apply[X](q);
+        }
     } else {
         r := apply[Z](r);
     }

@@ -2,7 +2,17 @@
 proc swap_join(x : qubit, y : qubit) -> qubit * qubit {
     a := new();
     a := apply[H](a);
-    b := measure(a);
-    if b then { z := (y, x); } else { z := (x, y); }
+    b := measure(a); 
+    if b then {
+        z := (y, x);
+    }
+    else {
+        z := (x, y);
+    }
+
+    // if(m0==1) cx q[1],q[0];
+    // if(m0==1) cx q[0],q[1];
+    // if(m0==1) cx q[1],q[0];
+
     return z;
 }
