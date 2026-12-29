@@ -16,25 +16,26 @@ import cmath
 import math
 from fractions import Fraction
 from functools import lru_cache
-from typing import Iterable, List, Sequence
+from typing import List, Mapping
 
 
 class Elt:
-    """An element of Q[zeta_k] (in practice always inside Z[1/2][zeta_k])."""
+    """An element of Q[zeta_k] (in practice always inside Z[1/2][zeta_k]).
+
+    Stored sparsely as {exponent: non-zero coefficient}.  A level-k element has up to 2^(k-1)
+    coefficients, but phases and V use one or two, so large k (e.g. a QFT on many qubits) stays cheap.
+    """
 
     __slots__ = ("k", "c")
 
-    def __init__(self, k: int, coeffs: Sequence[Fraction]):
+    def __init__(self, k: int, coeffs: Mapping[int, Fraction]):
         self.k = k
-        n = 1 << (k - 1)
-        if len(coeffs) != n:
-            raise ValueError("wrong coefficient count")
-        self.c = tuple(Fraction(x) for x in coeffs)
+        self.c = {j: Fraction(a) for j, a in coeffs.items() if a}
 
     # -- constructors -------------------------------------------------
     @staticmethod
     def zero(k: int) -> "Elt":
-        return Elt(k, [0] * (1 << (k - 1)))
+        return Elt(k, {})
 
     @staticmethod
     def one(k: int) -> "Elt":
@@ -42,9 +43,7 @@ class Elt:
 
     @staticmethod
     def from_int(k: int, v) -> "Elt":
-        c = [Fraction(0)] * (1 << (k - 1))
-        c[0] = Fraction(v)
-        return Elt(k, c)
+        return Elt(k, {0: v})
 
     @staticmethod
     def zeta_pow(k: int, e: int) -> "Elt":
@@ -52,55 +51,46 @@ class Elt:
         n = 1 << k
         half = n >> 1
         e %= n
-        sign = 1
-        if e >= half:
-            e -= half
-            sign = -1
-        c = [Fraction(0)] * half
-        c[e] = Fraction(sign)
-        return Elt(k, c)
+        return Elt(k, {e - half: -1} if e >= half else {e: 1})
 
     # -- ring operations ------------------------------------------------
     def __add__(self, other: "Elt") -> "Elt":
         if isinstance(other, int):
             other = Elt.from_int(self.k, other)
-        return Elt(self.k, [a + b for a, b in zip(self.c, other.c)])
+        out = dict(self.c)
+        for j, b in other.c.items():
+            out[j] = out.get(j, 0) + b
+        return Elt(self.k, out)
 
     __radd__ = __add__
 
     def __neg__(self) -> "Elt":
-        return Elt(self.k, [-a for a in self.c])
+        return Elt(self.k, {j: -a for j, a in self.c.items()})
 
     def __sub__(self, other: "Elt") -> "Elt":
         return self + (-other)
 
     def __mul__(self, other) -> "Elt":
         if isinstance(other, (int, Fraction)):
-            return Elt(self.k, [a * other for a in self.c])
+            return Elt(self.k, {j: a * other for j, a in self.c.items()})
         half = 1 << (self.k - 1)
-        out = [Fraction(0)] * half
-        for i, a in enumerate(self.c):
-            if a == 0:
-                continue
-            for j, b in enumerate(other.c):
-                if b == 0:
-                    continue
+        out = {}
+        for i, a in self.c.items():
+            for j, b in other.c.items():
                 e = i + j
                 if e >= half:
-                    out[e - half] -= a * b
+                    out[e - half] = out.get(e - half, 0) - a * b
                 else:
-                    out[e] += a * b
+                    out[e] = out.get(e, 0) + a * b
         return Elt(self.k, out)
 
     __rmul__ = __mul__
 
     def conj(self) -> "Elt":
         """Complex conjugate: zeta -> zeta^-1."""
-        acc = Elt.zero(self.k)
-        for j, a in enumerate(self.c):
-            if a != 0:
-                acc = acc + Elt.zeta_pow(self.k, -j) * a
-        return acc
+        half = 1 << (self.k - 1)
+        # zeta^-j = -zeta^(half - j) for 0 < j < half
+        return Elt(self.k, {(half - j if j else 0): (-a if j else a) for j, a in self.c.items()})
 
     # -- comparison ------------------------------------------------------
     def __eq__(self, other) -> bool:
@@ -109,20 +99,17 @@ class Elt:
         return isinstance(other, Elt) and self.k == other.k and self.c == other.c
 
     def __hash__(self) -> int:
-        return hash((self.k, self.c))
+        return hash((self.k, frozenset(self.c.items())))
 
     def is_zero(self) -> bool:
-        return all(a == 0 for a in self.c)
+        return not self.c
 
     def to_complex(self) -> complex:
         n = 1 << self.k
-        return sum(float(a) * cmath.exp(2j * math.pi * j / n) for j, a in enumerate(self.c))
+        return sum((float(a) * cmath.exp(1j * (2 * math.pi * (j / n))) for j, a in sorted(self.c.items())), 0j)
 
     def __repr__(self) -> str:
-        terms = []
-        for j, a in enumerate(self.c):
-            if a != 0:
-                terms.append(f"{a}*z^{j}")
+        terms = [f"{a}*z^{j}" for j, a in sorted(self.c.items())]
         return "Elt(k=%d: %s)" % (self.k, " + ".join(terms) if terms else "0")
 
 

@@ -149,4 +149,5 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from tools.static_size import run  # adds size parameters: proc f[n](...) with --arg n=4
+    sys.exit(run(sys.modules[__name__]))
