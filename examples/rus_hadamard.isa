@@ -1,0 +1,10 @@
+// A loop that carries a data qubit (§15).  Each guard evaluation flips a fair coin a:
+// outcome 0 exits, outcome 1 applies H to the data qubit and loops.
+proc rus(d : qubit) -> qubit {
+    r := while x := d {
+        measure { a := new(); a := apply[H](a); return (a, x); };
+        continue y => { y := apply[H](y); return y; }
+        exit y => { return y; }
+    };
+    return r;
+}

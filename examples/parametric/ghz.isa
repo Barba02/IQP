@@ -1,0 +1,14 @@
+// n-qubit GHZ state (|0...0> + |1...1>)/sqrt(2), followed by a measurement of every qubit.
+// n is fixed before execution:  --arg n=3
+proc ghz[n](q: qubit[n]) -> bit[n] {
+    q[0] := apply[H](q[0]);
+    for i in 0..n-1 {
+        // control q[i], target q[i+1]
+        (q[i], q[i+1]) := apply[CX]((q[i], q[i+1]));
+    }
+    for i in 0..n {
+        m := measure(q[i]);
+        q[i] := m;
+    }
+    return q;
+}

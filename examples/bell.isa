@@ -1,0 +1,8 @@
+// Bell pair: (H (x) id) then CX.  Exercises tensor values and a two-qubit FQC region.
+proc bell() -> qubit * qubit {
+    a := new();
+    b := new();
+    a := apply[H](a);
+    (a, b) := apply[CX]((a, b));
+    return (a, b);
+}

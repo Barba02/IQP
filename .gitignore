@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---- Virtual environments (create with: python -m venv .venv) ----
+.venv/
+venv/
+env/
+
+# ---- Test and tooling caches ----
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- ANTLR ----
+# The jar is a ~2 MB build tool, download it instead of committing it.
+# The generated parser in frontend/generated/ IS committed on purpose, so that
+# Java is only needed when the grammar changes.  Do not ignore that folder.
+antlr-*.jar
+*.jar
+.antlr/
+
+# ---- Compiler outputs (regenerate with: python isa.py compile ... -o ...) ----
+*.qasm
+!docs/**/*.qasm
+!examples/**/*.qasm
+
+# ---- Editors and IDEs ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- Operating system ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Local scratch ----
+scratch/
+tmp/
+*.log
+.env

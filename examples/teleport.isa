@@ -1,0 +1,15 @@
+// Teleportation with classical feed-forward: measurement results drive Pauli corrections
+// through `if` (= case, §6.3).  Denotes the identity channel on the input qubit.
+proc teleport(psi : qubit) -> qubit {
+    a := new();
+    b := new();
+    a := apply[H](a);
+    (a, b) := apply[CX]((a, b));
+    (psi, a) := apply[CX]((psi, a));
+    psi := apply[H](psi);
+    m1 := measure(psi);
+    m2 := measure(a);
+    if m2 then { b := apply[X](b); } else { skip; }
+    if m1 then { b := apply[Z](b); } else { skip; }
+    return b;
+}

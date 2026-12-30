@@ -1,0 +1,18 @@
+// n-qubit Quantum Fourier Transform:  |x> -> 2^(-n/2) sum_y e^(2 pi i x y / 2^n) |y>
+// q[0] is the most significant qubit.  n is fixed before execution:  --arg n=4
+// Gates: n Hadamards, n(n-1)/2 controlled phases of angle 2 pi / 2^d (d = 2..n),
+// then the reversal of the qubit order.
+
+proc qft[n](q: qubit[n]) -> qubit[n] {
+    for i in 0..n {
+        q[i] := apply[H](q[i]);
+        for j in i+1..n {
+            // controlled phase: control q[j], target q[i], distance d = j-i+1
+            (q[j], q[i]) := apply[ctrl(id[1] + phase(1, j-i+1))]((q[j], q[i]));
+        }
+    }
+    for i in 0..n/2 {
+        (q[i], q[n-1-i]) := apply[SWAP]((q[i], q[n-1-i]));
+    }
+    return q;
+}

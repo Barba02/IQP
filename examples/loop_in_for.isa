@@ -1,0 +1,12 @@
+// A while loop inside a counted loop: two fair-coin loops in sequence (L_m composed with itself).
+proc twice() -> unit {
+    u := for[2] s := () {
+        r := while p := { q := new(); q := apply[H](q); return q; } {
+            measure (p, ());
+            continue y => { q := new(); q := apply[H](q); return q; }
+            exit y => { return (); }
+        };
+        return r;
+    };
+    return u;
+}

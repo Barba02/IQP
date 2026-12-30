@@ -1,0 +1,5 @@
+// The identity channel on one qubit.  Reference program for the exact equivalence check:
+//   python isapi.py examples/teleport.isa --equiv examples/identity.isa
+proc identity(q : qubit) -> qubit {
+    return q;
+}
