@@ -122,7 +122,7 @@ Optional, only for `tools/plot_qasm.py`: `matplotlib` and `pylatexenc`.
 Linux and macOS:
 
 ```
-git clone -b prod https://github.com/Barba02/IQP.git
+git clone https://github.com/Barba02/IQP.git
 cd IQP
 python3 -m venv .venv
 source .venv/bin/activate
@@ -132,7 +132,7 @@ pip install -r requirements.txt
 Windows (PowerShell):
 
 ```
-git clone -b prod https://github.com/Barba02/IQP.git
+git clone https://github.com/Barba02/IQP.git
 cd IQP
 py -3.12 -m venv .venv
 .venv\Scripts\Activate.ps1
